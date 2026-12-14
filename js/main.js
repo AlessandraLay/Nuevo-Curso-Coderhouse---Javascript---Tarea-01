@@ -1,7 +1,7 @@
 /* =====================================================
      Simulador de acceso a Crowna
    - TAREA 1 (Pre-entrega 1): registro con prueba gratis
-   Se ejecuta al hacer clic en el botón "Inicia sesión"
+   Se ejecuta al hacer clic en el botón "Inicia sesión" en index.html
 ===================================================== */
 
 // Datos fijos del simulador
